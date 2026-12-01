@@ -1,12 +1,11 @@
 # Hi, I'm Faisal Farooque 👋
 
 **Backend .NET developer with 5 years of experience building secure, maintainable web systems in C# and ASP.NET Core.**
-Based in Freiberg, Germany, and open to backend / full-stack .NET roles across Germany (onsite, hybrid or remote).
+Based in Freiberg, Germany. Open to backend and full-stack .NET roles (onsite, hybrid or remote).
 
 - 💼 Fintech, payments, credit rating, HR systems and multi-tenant SaaS
 - 🔐 Identity and security: JWT, OAuth 2.0 / OpenID Connect, SSO, MFA, role-based access control
 - 🏗️ Clean, testable architecture: REST APIs, CQRS, Domain-Driven Design, microservices
-- 🗣️ English (fluent), German (learning)
 
 ---
 
@@ -41,4 +40,4 @@ Based in Freiberg, Germany, and open to backend / full-stack .NET roles across G
 
 ---
 
-📫 Open to opportunities in Germany. Feel free to reach out via GitHub or LinkedIn.
+📫 Open to new opportunities. Feel free to reach out via GitHub or LinkedIn.
