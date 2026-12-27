@@ -27,6 +27,7 @@ Based in Germany. Open to backend and full-stack .NET roles (onsite, hybrid or r
 
 | Project | What it shows |
 | --- | --- |
+| ⭐ [**VoicePilot**](https://github.com/FFA101-code/VoicePilot-Showcase) | Controls a Windows PC by voice. Works out what was really said, corrects mishearings, asks when it is not sure, and remembers. Online and offline Whisper, AI planner with safety checks, UI Automation, 218 automated tests. Showcase page; source code on request. *C# · WPF · .NET 10 · Whisper · LLMs* |
 | [**Converza**](https://github.com/FFA101-code/Converza) | Multi-tenant customer support SaaS: website live chat, WhatsApp and Facebook Messenger in one real-time agent inbox. Tenant isolation with EF Core global query filters, JWT + RBAC, auto-assignment, SignalR. *ASP.NET Core · SignalR · EF Core · SQL Server · Angular* |
 | [**WebBlazorCRUD**](https://github.com/FFA101-code/WebBlazorCRUD) | Full-stack client management app with validation, migrations on startup and the whole stack in one `docker compose up`. CI builds the solution and both images. *Blazor WASM · ASP.NET Core Web API · EF Core · Docker · GitHub Actions* |
 | [**microservices-yarp-blazor**](https://github.com/FFA101-code/microservices-yarp-blazor) | Small microservice setup: two independent minimal-API services, each with its own database, behind a YARP API gateway, with a Blazor Server front end that only knows the gateway. *ASP.NET Core · YARP · EF Core · SQLite · Blazor Server* |
